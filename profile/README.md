@@ -4,7 +4,7 @@
 
 # Suropriyo Enterprise (OPC) Private Limited
 
-**Enterprise web applications, e-commerce platforms and HR systems — built in Kolkata, India.**
+**Enterprise web applications, e-commerce platforms and HR systems — built in Howrah, West Bengal, India.**
 
 [Website](https://suropriyo.in) · [LinkedIn](https://www.linkedin.com/company/suropriyo-enterprise) · [Careers](https://suropriyo.in/careers) · [Contact](mailto:support@suropriyo.in)
 
@@ -23,4 +23,4 @@
 > Client and product code is kept in private repositories.
 
 ## Get in touch
-📧 support@suropriyo.in · 🌐 [suropriyo.in](https://suropriyo.in) · 💼 [Careers](https://suropriyo.in/careers) · 📍 Kolkata, India
+📧 support@suropriyo.in · 🌐 [suropriyo.in](https://suropriyo.in) · 💼 [Careers](https://suropriyo.in/careers) · 📍 Howrah, West Bengal, India
