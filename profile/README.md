@@ -1,0 +1,22 @@
+<div align="center">
+
+# Suropriyo Enterprise (OPC) Private Limited
+
+**Enterprise web applications, e-commerce platforms and HR systems — built in Kolkata, India.**
+
+[Website](https://suropriyo.in) · [Contact](mailto:support@suropriyo.in)
+
+</div>
+
+## What we build
+- **Enterprise web applications**: custom business software for operations, records and workflows
+- **E-commerce platforms**: storefronts, catalogues, orders and payments
+- **HR & employee portals**: recruitment, onboarding, attendance, payroll and employee self-service
+
+## How we work
+- Secure by default: role-based access, OTP verification, audited changes
+- Tested before release, reviewed through pull requests
+- Built to run in production and be maintained for years
+
+## Get in touch
+📧 support@suropriyo.in · 🌐 [suropriyo.in](https://suropriyo.in) · 📍 Kolkata, India
